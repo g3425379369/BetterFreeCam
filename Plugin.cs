@@ -171,7 +171,6 @@ namespace BetterFreeCam
             input.scrollForwardWasPressed = input.scrollBackwardWasPressed = false;
             input.scrollForwardIsPressed = input.scrollBackwardIsPressed = false;
             input.selectSlotForwardWasPressed = input.selectSlotBackwardWasPressed = false;
-            input.unselectSlotWasPressed = input.selectBackpackWasPressed = false;
             input.spectateLeftWasPressed = input.spectateRightWasPressed = false;
             input.sprintToggleIsPressed = input.pingWasPressed = input.pauseWasPressed = false;
         }
